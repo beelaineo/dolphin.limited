@@ -1,0 +1,324 @@
+{
+  "items": [
+    {
+      "name": "Henry Stambler",
+      "slug": "henry-stambler",
+      "sourcePageUrl": "https://boysbygirls.co.uk/news/portraits-of-henry-stambler",
+      "imageUrl": "https://boysbygirls.co.uk/uploads/images/Conversations/_800x418_crop_center-center_82_none/George_0542_HR.jpg?mtime=1550338337",
+      "confidence": "high",
+      "notes": "Editorial portrait from Boys By Girls.",
+      "status": "downloaded",
+      "file": "originals/henry-stambler.jpg"
+    },
+    {
+      "name": "Jessie-Ann Kohlman",
+      "slug": "jessie-ann-kohlman",
+      "sourcePageUrl": "https://www.themoviedb.org/person/3963145-jessie-ann-kohlman?language=en-US",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/2RSMu2iMDCdMKmvBWWvcmE8vjMj.jpg",
+      "confidence": "medium-high",
+      "notes": "TMDb profile photo.",
+      "status": "downloaded",
+      "file": "originals/jessie-ann-kohlman.jpg"
+    },
+    {
+      "name": "Eli Sheppard",
+      "slug": "eli-sheppard",
+      "sourcePageUrl": "https://sheppardcreative.design/",
+      "imageUrl": "https://images.squarespace-cdn.com/content/v1/649ab52cc2adbd70f94eeeda/9081fd6f-416c-420f-93de-47a0019ee2b2/13408802_1608511919439915_1758926469_n.jpg",
+      "confidence": "low",
+      "notes": "Best public face-photo candidate found for Eli Sheppard, but the Kim Petras creative-director linkage is not independently confirmed from this page.",
+      "status": "downloaded",
+      "file": "originals/eli-sheppard.webp"
+    },
+    {
+      "name": "Will Domke",
+      "slug": "will-domke",
+      "sourcePageUrl": "https://soundcloud.com/will-domke",
+      "imageUrl": "https://i1.sndcdn.com/avatars-le9ftamrzygAzOhV-jZkeug-t500x500.jpg",
+      "confidence": "medium",
+      "notes": "Strong DJ match via SoundCloud; actor identity was not independently confirmed.",
+      "status": "downloaded",
+      "file": "originals/will-domke.jpg"
+    },
+    {
+      "name": "Kae Whalen",
+      "slug": "kae-whalen",
+      "sourcePageUrl": "https://www.latimes.com/food/story/2020-02-08/tasting-notes-wine-service-kae-whalen-kismet",
+      "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/754f142/2147483647/strip/true/crop/5504x2890+0+390/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Ffc%2F4a%2F24fb239e4e23bfecc12cd6bc2d65%2Fla-photos-1staff-485368-fo-0130-kismet-kae-whalen-mrt-015.jpg",
+      "confidence": "high",
+      "notes": "Editorial feature image from the Los Angeles Times.",
+      "status": "downloaded",
+      "file": "originals/kae-whalen.jpg"
+    },
+    {
+      "name": "Deevious / Dee Revilla",
+      "slug": "deevious-dee-revilla",
+      "sourcePageUrl": "https://www.viberate.com/artist/deevious/",
+      "imageUrl": "https://viberate-upload.ams3.cdn.digitaloceanspaces.com/prod/entity/artist/deevious-FoX68",
+      "confidence": "low-medium",
+      "notes": "Good match for Deevious the musician; I could not verify that Dee Revilla is the same person.",
+      "status": "downloaded",
+      "file": "originals/deevious-dee-revilla.jpg"
+    },
+    {
+      "name": "Jake August",
+      "slug": "jake-august",
+      "sourcePageUrl": null,
+      "imageUrl": null,
+      "confidence": "unresolved",
+      "notes": "Could not confidently match an actor by this exact name to a public face photo.",
+      "status": "unresolved",
+      "file": null
+    },
+    {
+      "name": "Shane Thomas",
+      "slug": "shane-thomas",
+      "sourcePageUrl": "https://www.insomniac.com/music/artists/shane-thomas/",
+      "imageUrl": "https://d3vhc53cl8e8km.cloudfront.net/artists/7269/38d695c8-d95e-11ef-954e-0ecc81f4ee58.jpg",
+      "confidence": "high",
+      "notes": "Insomniac artist profile image.",
+      "status": "downloaded",
+      "file": "originals/shane-thomas.jpg"
+    },
+    {
+      "name": "Vicky with a V",
+      "slug": "vicky-with-a-v",
+      "sourcePageUrl": "https://www.youtube.com/watch?v=p_CwKXcDv1Q",
+      "imageUrl": "https://i.ytimg.com/vi/p_CwKXcDv1Q/hqdefault.jpg",
+      "confidence": "high",
+      "notes": "Official thumbnail from the Netflix clip featuring John Early as Vicky.",
+      "status": "downloaded",
+      "file": "originals/vicky-with-a-v.jpg"
+    },
+    {
+      "name": "Shigecki",
+      "slug": "shigecki",
+      "sourcePageUrl": "https://www.ladygunn.com/music/interviews-music/shigecki-interview/",
+      "imageUrl": "https://www.ladygunn.com/wp-content/uploads/2021/02/Screen-Shot-2021-02-24-at-5.54.38-PM-e1614207951249.png",
+      "confidence": "high",
+      "notes": "Lead interview image from LADYGUNN.",
+      "status": "downloaded",
+      "file": "originals/shigecki.png"
+    },
+    {
+      "name": "Dalton Colette",
+      "slug": "dalton-colette",
+      "sourcePageUrl": "https://ra.co/dj/daltoncollette",
+      "imageUrl": "https://static.ra.co/images/profiles/square/daltoncollette.jpg?dateUpdated=1747730299000",
+      "confidence": "medium",
+      "notes": "Face photo from an indexed Dalton Collette artist profile; search results also surfaced Crawford Models and LinkedIn pages for the same name.",
+      "status": "downloaded",
+      "file": "originals/dalton-colette.jpg"
+    },
+    {
+      "name": "BEBE (aka Alex Lopez)",
+      "slug": "bebe-alex-lopez",
+      "sourcePageUrl": "https://www.theconcepthotels.com/en/dj-bebe",
+      "imageUrl": "https://images2.neobookings.com/cms/theconcepthotels.com/section/dj-bebe/pics/dj-bebe-60e9yznln9.jpeg?quality=",
+      "confidence": "low",
+      "notes": "Good public match for DJ Bebe, but I could not independently confirm the Alex Lopez alias.",
+      "status": "downloaded",
+      "file": "originals/bebe-alex-lopez.jpg"
+    },
+    {
+      "name": "Violet Chachki",
+      "slug": "violet-chachki",
+      "sourcePageUrl": "https://www.elitemodels.com/new-york/image/7982-violet-chachki",
+      "imageUrl": "https://mediaslide-us.storage.googleapis.com/elitemodels/pictures/7982/644/profile-1750574838-92a995015669774f51823319273f5159.jpg",
+      "confidence": "high",
+      "notes": "Elite Models profile image.",
+      "status": "downloaded",
+      "file": "originals/violet-chachki.jpg"
+    },
+    {
+      "name": "Laurel Halo",
+      "slug": "laurel-halo",
+      "sourcePageUrl": "https://www.laurelhalo.com/",
+      "imageUrl": "https://www.laurelhalo.com/wp-content/uploads/2024/03/laurel-halo-%C2%A9norrel-blair-press-6667-lowres.jpg",
+      "confidence": "high",
+      "notes": "Official site press image.",
+      "status": "downloaded",
+      "file": "originals/laurel-halo.jpg"
+    },
+    {
+      "name": "Kate Berlant",
+      "slug": "kate-berlant",
+      "sourcePageUrl": "https://www.justjared.com/photo-gallery/5007151/kate-berlant-opening-night-01/",
+      "imageUrl": "https://cdn01.justjared.com/wp-content/uploads/2024/01/kate-opening/kate-berlant-opening-night-01.jpg",
+      "confidence": "medium",
+      "notes": "Public event photo from Just Jared.",
+      "status": "downloaded",
+      "file": "originals/kate-berlant.jpg"
+    },
+    {
+      "name": "Alima Lee",
+      "slug": "alima-lee",
+      "sourcePageUrl": "https://www.dazeddigital.com/projects/article/48910/1/alima-lee-filmmaker-biography-dazed-100-2020-profile",
+      "imageUrl": "https://images-prod.dazeddigital.com/300/azure/dazed-prod/1390/4/1394540.jpg",
+      "confidence": "medium",
+      "notes": "Image from Dazed 100 profile.",
+      "status": "downloaded",
+      "file": "originals/alima-lee.jpg"
+    },
+    {
+      "name": "Bapari",
+      "slug": "bapari",
+      "sourcePageUrl": "https://www.interviewmagazine.com/music/bapari-will-give-you-the-aux-cord-if-youre-not-a-dj",
+      "imageUrl": "https://www.interviewmagazine.com/wp-content/uploads/2024/01/Bapari-Interview-Mag-Selfie-scaled-e1704148866833.jpg",
+      "confidence": "high",
+      "notes": "Interview Magazine portrait.",
+      "status": "downloaded",
+      "file": "originals/bapari.jpg"
+    },
+    {
+      "name": "Casey MQ",
+      "slug": "casey-mq",
+      "sourcePageUrl": "https://caseymq.com/about",
+      "imageUrl": "https://images.squarespace-cdn.com/content/v1/5633bf19e4b061d9034195ad/1450114548886-2QR7C8TE0TW8WG2UXZT1/C514209-R1-15-16.jpg",
+      "confidence": "high",
+      "notes": "Official about-page portrait.",
+      "status": "downloaded",
+      "file": "originals/casey-mq.webp"
+    },
+    {
+      "name": "Zsela",
+      "slug": "zsela",
+      "sourcePageUrl": "https://www.wmagazine.com/culture/zsela-thompson-interview-ache-of-victory",
+      "imageUrl": "https://imgix.bustle.com/uploads/image/2021/5/4/652d97ec-62c3-4454-aa72-2fdb4fa6c7ea-zsela_wmag_final.jpg?w=1200&h=630&fit=crop&crop=faces&fm=jpg",
+      "confidence": "high",
+      "notes": "W Magazine feature image.",
+      "status": "downloaded",
+      "file": "originals/zsela.jpg"
+    },
+    {
+      "name": "DJ Trick (Jen Sillen)",
+      "slug": "dj-trick-jen-sillen",
+      "sourcePageUrl": "https://soundcloud.com/djtricknyc",
+      "imageUrl": "https://i1.sndcdn.com/avatars-VpFQAW48VGT47Lzz-VxVRSA-t500x500.jpg",
+      "confidence": "high",
+      "notes": "SoundCloud profile photo; identity cross-checked against DEMO Festival bio and the official DJ Trick site.",
+      "status": "downloaded",
+      "file": "originals/dj-trick-jen-sillen.jpg"
+    },
+    {
+      "name": "Shane Clay",
+      "slug": "shane-clay",
+      "sourcePageUrl": "https://www.youtube.com/@shaneclay1630",
+      "imageUrl": "https://yt3.googleusercontent.com/DQYqcob43hIN4c6xuswbflh8EM8oCUKLYhXiK0ef0mKzgVX51YTIPl38Ozd8_lsGMATOZBU1FJ8=s900-c-k-c0x00ffffff-no-rj",
+      "confidence": "medium",
+      "notes": "Best public face image found for the musician using indexed YouTube results plus Bandcamp/Apple Music corroboration.",
+      "status": "downloaded",
+      "file": "originals/shane-clay.jpg"
+    },
+    {
+      "name": "Brownskinhazel",
+      "slug": "brownskinhazel",
+      "sourcePageUrl": null,
+      "imageUrl": null,
+      "confidence": "unresolved",
+      "notes": "I found a likely creator-profile image source, but the direct asset was blocked and alternate public matches were inconclusive.",
+      "status": "unresolved",
+      "file": null
+    },
+    {
+      "name": "Mia Carucci",
+      "slug": "mia-carucci",
+      "sourcePageUrl": "https://www.standardhotels.com/culture/dj-mia-carucci-style-interview",
+      "imageUrl": "https://duvx7h32ggrur.cloudfront.net/attachments/c4845021ce42c5f24c1fe54c892dbc4c015f0998/store/optimize_v1/480/60/jpeg/53a98eda10dc608063fab8ab0ec769a36fd4ab2866bfaa18e207d0b8642c/mia+carucci+header+1.jpg",
+      "confidence": "high",
+      "notes": "Editorial image from The Standard interview feature.",
+      "status": "downloaded",
+      "file": "originals/mia-carucci.jpg"
+    },
+    {
+      "name": "Nightfeelings (Nick Weiss)",
+      "slug": "nightfeelings-nick-weiss",
+      "sourcePageUrl": "https://heavydutymusic.com/heavy-duty-publishing-welcomes-nightfeelings/",
+      "imageUrl": "https://heavydutymusic.com/wp-content/uploads/2023/11/nightfeelings.jpeg",
+      "confidence": "high",
+      "notes": "Heavy Duty Music profile image.",
+      "status": "downloaded",
+      "file": "originals/nightfeelings-nick-weiss.jpg"
+    },
+    {
+      "name": "DeSe (DeSe Escobar / 1inamillionangel)",
+      "slug": "dese-escobar",
+      "sourcePageUrl": "https://www.interviewmagazine.com/fashion/dese-escobar",
+      "imageUrl": "https://www.interviewmagazine.com/wp-content/uploads/2023/10/DeSe-Escobar-Interview-web-1-scaled.jpg",
+      "confidence": "high",
+      "notes": "Interview Magazine portrait.",
+      "status": "downloaded",
+      "file": "originals/dese-escobar.jpg"
+    },
+    {
+      "name": "Jasmine Johnson",
+      "slug": "jasmine-johnson",
+      "sourcePageUrl": "https://www.jasminejjohnson.com/",
+      "imageUrl": "http://static1.squarespace.com/static/646d47462bd98236c89cb598/t/64cd1810b3583a24d0433fd3/1757990571126/Screenshot+2023-08-04+at+11.23.10+AM.png?format=1500w",
+      "confidence": "low",
+      "notes": "Official director site image; I could not independently confirm the same person is also the requested DJ.",
+      "status": "downloaded",
+      "file": "originals/jasmine-johnson.webp"
+    },
+    {
+      "name": "Flirty800",
+      "slug": "flirty800",
+      "sourcePageUrl": "https://www.interviewmagazine.com/music/dj-flirty800-wants-you-to-leave-your-boyfriend",
+      "imageUrl": "https://www.interviewmagazine.com/wp-content/uploads/2025/08/flirty_soundadvice-scaled.jpg",
+      "confidence": "high",
+      "notes": "Interview Magazine portrait.",
+      "status": "downloaded",
+      "file": "originals/flirty800.jpg"
+    },
+    {
+      "name": "Heather Jewett",
+      "slug": "heather-jewett",
+      "sourcePageUrl": "https://ladytoladycomedy.com/heather-jewett/",
+      "imageUrl": "https://ladytoladycomedy.com/wp-content/uploads/2018/07/unnamed-1.jpg",
+      "confidence": "low",
+      "notes": "Best accessible public face image found for Heather Jewett after the stronger musician interview source blocked automated access.",
+      "status": "downloaded",
+      "file": "originals/heather-jewett.jpg"
+    },
+    {
+      "name": "Devendra Banhart",
+      "slug": "devendra-banhart",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:DevendraBanhart.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/DevendraBanhart.jpg",
+      "confidence": "high",
+      "notes": "Wikimedia Commons portrait.",
+      "status": "downloaded",
+      "file": "originals/devendra-banhart.jpg"
+    },
+    {
+      "name": "Niko the Ikon",
+      "slug": "niko-the-ikon",
+      "sourcePageUrl": "https://www.dazeddigital.com/artsandculture/article/17630/1/niko-the-ikon-vs-tierney-finster",
+      "imageUrl": "https://images-prod.dazeddigital.com/900/azure/dazed-prod/1050/4/1054437.jpg",
+      "confidence": "medium",
+      "notes": "Face image from a Dazed feature; public indexed evidence connects the alias, but DJ-specific corroboration was limited.",
+      "status": "downloaded",
+      "file": "originals/niko-the-ikon.jpg"
+    },
+    {
+      "name": "DIME (Tyler Kai Jones)",
+      "slug": "dime-tyler-kai-jones",
+      "sourcePageUrl": "https://ra.co/dj/ty-jones",
+      "imageUrl": "https://static.ra.co/images/profiles/square/ty-jones.jpg?dateUpdated=1705537285243",
+      "confidence": "low",
+      "notes": "Good public face photo for Ty-Jones, but I could not independently verify the DIME / Tyler Kai Jones alias chain.",
+      "status": "downloaded",
+      "file": "originals/dime-tyler-kai-jones.jpg"
+    },
+    {
+      "name": "Buckmonster",
+      "slug": "buckmonster",
+      "sourcePageUrl": null,
+      "imageUrl": null,
+      "confidence": "unresolved",
+      "notes": "Could not confidently tie the exact Buckmonster DJ alias to a public face photo.",
+      "status": "unresolved",
+      "file": null
+    }
+  ]
+}
